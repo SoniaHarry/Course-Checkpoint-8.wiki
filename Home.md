@@ -234,7 +234,7 @@ REFERENCIAS:
 
 Las variables pueden declararse en Javascript de 3 maneras, usando:
 
-* ## **VAR:**
+* ### **VAR:**
 
 Estas variables se pueden modificar.
 La palabra clave **var** sólo debe usarse en código escrito para navegadores más antiguos.
@@ -331,7 +331,7 @@ Si el $\color{blue}contador >3$ devuelve true, $\color{blue}saludar$ se redefine
 
 Si has utilizado $\color{blue}saludar$ en otras partes de tu código, puede que te sorprenda la salida que puedes obtener. Esto probablemente causará muchos errores en tu código. Por eso son necesarios **let** y **const**.
 
-* ## **LET:**
+* ### **LET:**
 
 Se definen valores que se pueden modificar.
 
@@ -401,7 +401,7 @@ console.log(saludar); // "Hi Hola"
 ### Hoisting de let
 Al igual que  var, las declaraciones let se elevan a la parte superior. A diferencia de var que se inicializa como undefined, la palabra clave let no se inicializa. Sí que si intentas usar una variable let antes de declararla, obtendrás un Reference Error.
 
-* ## **CONST:**
+* ### **CONST:**
 
 Estas variables mantienen valores constantes y al igual que las **let** no se pueden volver a declarar.
 
@@ -547,7 +547,7 @@ La utilización de las funciones flecha es limitada y no se puede utilizar en to
 ### Resumen:
 * Las funciones de flecha son útiles para acciones simples, especialmente las de una sola línea. Vienen en dos variantes:
 
-Sin llaves: `(...args) => expression` – el lado derecho es una expresión: la función la evalúa y devuelve el resultado. Pueden omitirse los paréntesis si solo hay un argumento, por ejemplo n => n*2.
+Sin llaves: `(...args) => expression` – el lado derecho es una expresión: la función la evalúa y devuelve el resultado. Pueden omitirse los paréntesis si solo hay un argumento, por ejemplo `n => n*2´.
 
 Con llaves: `(...args) => { body }` – las llaves nos permiten escribir varias declaraciones dentro de la función, pero necesitamos un return explícito para devolver algo.
 
