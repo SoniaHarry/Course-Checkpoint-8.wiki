@@ -1,0 +1,194 @@
+# Bienvenido al Course-Checkpoint-8 wiki!
+
+## Qué tipo de bucles hay en JS?
+
+JavaScript soporta varios tipos de bucles, a continuación se muestra cada tipo:
+
+* **FOR**
+
+<ins>_Sintaxis:_</ins>
+
+`
+for (expresion1; expresion2; expresion3) {
+  // bloque de código a ejecutar
+}
+`
+
+expresion1 -> Se ejecuta (una vez) antes de la ejecución del bloque de código.
+
+expresion2 -> Define la condición para ejecutar el bloque de código.
+
+expresion3 -> Se ejecuta (cada vez) después de que se haya ejecutado el bloque de código.
+
+<ins>_Ejemplo:_</ins>
+
+`
+for (let i = 0; i < 5; i++) {
+  text += "The number is " + i + "<br>";
+}
+`
+
+<ins>_Analicemos este caso:_</ins>
+
+expresion1 -> let i = 0
+Se usa para inicializar la variable inicial
+
+NOTA: Se pueden inicializar en la expresion1 varios valores siempre separados por una coma. 
+Ejemplo:
+for (let i = 0, len = cars.length, text = ""; i < len; i++) {
+  text += cars[i] + "<br>";
+}
+
+NOTA2: Expresion1 es opcional. Ejemplo:
+let i = 0
+for (; i < 5; i++) {
+  text += "The number is " + i + "<br>";
+}
+
+Expresion 2 -> i < 5
+Se usa para evaluar la condición de la variable inicial. Si la expresion2 es verdadera el ciclo comenzará de nuevo, si la expresion2 devuelve falso el ciclo finalizará.
+
+NOTA: Expresion2 es opcional. Pero es IMPORTANTE que dentro del bucle exista la instrucción "break" que provoca una interrupción del bucle, ya que sino el bucle nunca terminaría provocando que el navegador se bloquee.
+
+Expresión3 -> i++
+Se usa para incrementar el valor de la variable inicial, aunque puede hacer cualquier cosa; incrementar, decrementar, ...
+
+NOTA: Expresión3 es opcional. Pero habrá que incrementarla o realizar la operación que sea dentro del bucle. Ejemplo:
+ 
+for (let i = 0; i < 5;) {
+  text += "The number is " + i + "<br>";
+  i++
+}
+
+- for in
+
+Sintaxis
+
+for (key in object) {
+  // code block to be executed
+}
+
+Ejemplo:
+
+const client = {name:"John", surname:"Doe", age:25};
+
+let text = "";
+for (let c in client) {
+  text += person[c];
+}
+
+En este caso el bucle for interatua sobre el objeto client.
+Cada iteración devuelve una clave "c"(name, surname,...)
+La clave se utiliza para acceder al valor, es decir, client[c]
+(client['name'], ...)
+
+
+Además utilizando for in se pueden recorrer las propiedades de una matriz.
+Ejemplo:
+const numbers = [45, 4, 9, 16, 25];
+
+let text = "";
+for (let x in numbers) {
+  text += numbers[x];
+}
+
+NOTA: No use este for in en una matriz si el orden del índice es importante. Es mejor utilizar un bucle for of ó Array.forEach() cuando el orden es importante.
+
+Array.forEach()
+El método forEach() llama a una función (una función de devolución de llamada) una vez para cada elemento de la matriz. Ejemplo:
+
+const numbers = [45, 4, 9, 16, 25];
+
+let text = "";
+numbers.forEach(myFunction);
+
+function myFunction(value, index, array) {
+  text += value;
+}
+
+
+
+- for of
+recorre los valores de un objeto iterable. Le permite recorrer estructuras de datos iterables como matrices, cadenas, listas ...
+
+Sintaxis
+
+for (variable of iterable) {
+  // code block to be executed
+}
+
+Variable -> para cada iteración, el valor de la siguiente propiedad se asigna a la variable. La variable se puede declarar con const, let o var.
+
+iterable: un objeto que tiene propiedades iterables.
+
+Ejemplo array:
+const cars = ["BMW", "Volvo", "Mini"];
+
+let text = "";
+for (let x of cars) {
+  text += x;
+}
+
+Ejemplo string:
+
+let language = "JavaScript";
+
+let text = "";
+for (let x of language) {
+text += x;
+}
+
+- while
+El bucle while recorre un bloque de código siempre que una condición especificada sea verdadera.
+
+Sintaxis
+
+while (condition) {
+  // code block to be executed
+}
+
+Ejemplo:
+
+while (i < 10) {
+  text += "The number is " + i;
+  i++;
+}
+
+condición -> i < 10 . el código del bucle se ejecutará una y otra vez, siempre que la variable (i) sea menor que 10.
+
+NOTA: Recuerde incrementar el valor de la variable usada en la condición ( i++; ) porque sino el bucle nunca terminará y estariamos en un bucle infinito.
+
+- do while
+
+Este bucle es una variante del bucle while. Este bucle ejecutará el bloque de código una vez, antes de verificar si la condición es verdadera, luego repetirá el bucle mientras la condición sea verdadera.
+
+Sintaxis
+
+do {
+  // code block to be executed
+}
+while (condition);
+
+
+Ejemplo:
+do {
+  text += "The number is " + i;
+  i++;
+}
+while (i < 10);
+
+El siguiente ejemplo utiliza un bucle do while. El bucle siempre se ejecutará al menos una vez, incluso si la condición es falsa, porque el bloque de código se ejecuta antes de que se pruebe la condición.
+
+NOTA: Recuerde incrementar el valor de la variable usada en la condición ( i++; ) porque sino el bucle nunca terminará y estariamos en un bucle infinito.
+
+
+https://www.w3schools.com/js/js_loop_for.asp
+https://www.w3schools.com/js/js_loop_forin.asp
+https://www.w3schools.com/js/js_loop_forof.asp
+https://www.w3schools.com/js/js_loop_while.asp
+
+
+
+
+
+***
