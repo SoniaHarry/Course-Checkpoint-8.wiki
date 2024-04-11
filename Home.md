@@ -234,7 +234,7 @@ REFERENCIAS:
 
 Las variables pueden declararse en Javascript de 3 maneras, usando:
 
-* ### **VAR:**
+* ### **VAR**
 
 Estas variables se pueden modificar.
 La palabra clave **var** sólo debe usarse en código escrito para navegadores más antiguos.
@@ -331,7 +331,7 @@ Si el $\color{blue}contador >3$ devuelve true, $\color{blue}saludar$ se redefine
 
 Si has utilizado $\color{blue}saludar$ en otras partes de tu código, puede que te sorprenda la salida que puedes obtener. Esto probablemente causará muchos errores en tu código. Por eso son necesarios **let** y **const**.
 
-* ### **LET:**
+* ### **LET**
 
 Se definen valores que se pueden modificar.
 
@@ -401,7 +401,7 @@ console.log(saludar); // "Hi Hola"
 <ins>_Hoisting de let_<ins>
 Al igual que  var, las declaraciones let se elevan a la parte superior. A diferencia de var que se inicializa como undefined, la palabra clave let no se inicializa. Sí que si intentas usar una variable let antes de declararla, obtendrás un Reference Error.
 
-* ### **CONST:**
+* ### **CONST**
 
 Estas variables mantienen valores constantes y al igual que las **let** no se pueden volver a declarar.
 
@@ -457,7 +457,7 @@ Como norma general:
 * Solo usa let si no puedes usar const.
 * Utilice var únicamente si DEBE admitir navegadores antiguos.
 
-### Diferencias:
+### Diferencias
 
 * Las declaraciones **var** tienen un ámbito global o un ámbito local, mientras que **let** y **const** tienen un ámbito de bloque.
 * Las variables **var** pueden ser modificadas y re-declaradas dentro de su ámbito, mientras que las variables **let** pueden ser modificadas, pero no re-declaradas; y las variables **const** no pueden ser modificadas ni re-declaradas.
@@ -534,7 +534,7 @@ hello = function(){
 
 La utilización de las funciones flecha es limitada y no se puede utilizar en todas las situaciones.
 
-### Diferencias y limitaciones:
+### Diferencias y limitaciones
 
 * No tiene sus propios enlaces a this o super y no se debe usar como métodos.
 * No tiene argumentos o palabras clave new.target.
@@ -542,7 +542,7 @@ La utilización de las funciones flecha es limitada y no se puede utilizar en to
 * No se puede utilizar como constructor.
 * No se puede utilizar yield dentro de su cuerpo.
 
-### Resumen:
+### Resumen
 * Las funciones de flecha son útiles para acciones simples, especialmente las de una sola línea. Vienen en dos variantes:
 
 Sin llaves: `(...args) => expression` – el lado derecho es una expresión: la función la evalúa y devuelve el resultado. Pueden omitirse los paréntesis si solo hay un argumento, por ejemplo `n => n*2´.
