@@ -291,7 +291,7 @@ var saludar = "Hi, hola";
 saludar = "dice Hola";
 ```
 
-### Hoisting de var
+<ins>_Hoisting de var_<ins>
 
 Hoisting es un mecanismo de JavaScript en el que las variables y declaraciones de funciones se mueven a la parte superior de su ámbito antes de la ejecución del código. Esto significa que si hacemos esto:
 
@@ -310,7 +310,7 @@ saludar = "dice hola"
 
 Entonces las variables con **var** se elevan a la parte superior de su ámbito y se inicializan con un valor de **undefined**.
 
-### Problema con var
+<ins>_Problema con var_<ins>
 
 Existe un problema que viene con  **var**. 
 
@@ -398,7 +398,7 @@ if (true) {
 console.log(saludar); // "Hi Hola"
 ```
 
-### Hoisting de let
+<ins>_Hoisting de let_<ins>
 Al igual que  var, las declaraciones let se elevan a la parte superior. A diferencia de var que se inicializa como undefined, la palabra clave let no se inicializa. Sí que si intentas usar una variable let antes de declararla, obtendrás un Reference Error.
 
 * ### **CONST:**
@@ -446,9 +446,8 @@ saludar = {
 } // error:  Assignment to constant variable.
 ```
 
-### Hoisting de const
+<ins>_Hoisting de const_<ins>
 Al igual que let, const las declaraciones const se elevan a la parte superior, pero no se inicializan.
-
 
 Como norma general:
 
@@ -458,7 +457,7 @@ Como norma general:
 * Solo usa let si no puedes usar const.
 * Utilice var únicamente si DEBE admitir navegadores antiguos.
 
-## Diferencias:
+### Diferencias:
 
 * Las declaraciones **var** tienen un ámbito global o un ámbito local, mientras que **let** y **const** tienen un ámbito de bloque.
 * Las variables **var** pueden ser modificadas y re-declaradas dentro de su ámbito, mientras que las variables **let** pueden ser modificadas, pero no re-declaradas; y las variables **const** no pueden ser modificadas ni re-declaradas.
@@ -470,7 +469,6 @@ REFERENCIAS:
 [https://cybmeta.com/var-let-y-const-en-javascript](https://cybmeta.com/var-let-y-const-en-javascript)
 
 [https://www.freecodecamp.org/espanol/news/var-let-y-const-cual-es-la-diferencia/](https://www.freecodecamp.org/espanol/news/var-let-y-const-cual-es-la-diferencia/)
-
 
 ## ¿Qué es una función de flecha?
 
