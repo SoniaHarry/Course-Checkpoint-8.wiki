@@ -14,68 +14,79 @@ for (expresion1; expresion2; expresion3) {
 }
 `
 
-expresion1 -> Se ejecuta (una vez) antes de la ejecución del bloque de código.
+$\color{blue}expresion1$ -> Se ejecuta (una vez) antes de la ejecución del bloque de código.
 
-expresion2 -> Define la condición para ejecutar el bloque de código.
+$\color{blue}expresion2$ -> Define la condición para ejecutar el bloque de código.
 
-expresion3 -> Se ejecuta (cada vez) después de que se haya ejecutado el bloque de código.
+$\color{blue}expresion3$ -> Se ejecuta (cada vez) después de que se haya ejecutado el bloque de código.
 
 <ins>_Ejemplo:_</ins>
 
-`
+```
 for (let i = 0; i < 5; i++) {
   text += "The number is " + i + "<br>";
 }
-`
+```
 
 <ins>_Analicemos este caso:_</ins>
 
-expresion1 -> let i = 0
+$\color{blue}expresion1$ -> let i = 0
 Se usa para inicializar la variable inicial
 
-NOTA: Se pueden inicializar en la expresion1 varios valores siempre separados por una coma. 
-Ejemplo:
+> **_NOTA:_** Se pueden inicializar en la expresion1 varios valores siempre separados por una coma. 
+
+```
 for (let i = 0, len = cars.length, text = ""; i < len; i++) {
   text += cars[i] + "<br>";
 }
+```
 
-NOTA2: Expresion1 es opcional. Ejemplo:
+> **_NOTA:_** La expresion1 es opcional, habrá que inicializar la variable inicial antes del bucle.
+
+```
 let i = 0
 for (; i < 5; i++) {
   text += "The number is " + i + "<br>";
 }
+```
 
-Expresion 2 -> i < 5
+$\color{blue}expresion2$-> i < 5
 Se usa para evaluar la condición de la variable inicial. Si la expresion2 es verdadera el ciclo comenzará de nuevo, si la expresion2 devuelve falso el ciclo finalizará.
 
-NOTA: Expresion2 es opcional. Pero es IMPORTANTE que dentro del bucle exista la instrucción "break" que provoca una interrupción del bucle, ya que sino el bucle nunca terminaría provocando que el navegador se bloquee.
+> **_NOTA:_** La expresion2 es opcional. Pero es IMPORTANTE que dentro del bucle exista la instrucción *break* que provoca una interrupción del bucle, ya que sino el bucle nunca terminaría provocando que el navegador se bloquee.
 
-Expresión3 -> i++
+$\color{blue}expresion3$ -> i++
 Se usa para incrementar el valor de la variable inicial, aunque puede hacer cualquier cosa; incrementar, decrementar, ...
 
-NOTA: Expresión3 es opcional. Pero habrá que incrementarla o realizar la operación que sea dentro del bucle. Ejemplo:
- 
+> **_NOTA:_** La expresión3 es opcional. Pero habrá que incrementarla o realizar la operación que sea dentro del bucle. Ejemplo:
+
+``` 
 for (let i = 0; i < 5;) {
   text += "The number is " + i + "<br>";
   i++
 }
+```
 
-- for in
+* **FOR IN**
 
-Sintaxis
+<ins>_Sintaxis:_</ins>
 
+`
 for (key in object) {
-  // code block to be executed
+  // bloque de código a ejecutar
 }
+`
 
-Ejemplo:
+<ins>_Ejemplo:_<ins>
 
+```
 const client = {name:"John", surname:"Doe", age:25};
 
 let text = "";
 for (let c in client) {
   text += person[c];
 }
+```
 
 En este caso el bucle for interatua sobre el objeto client.
 Cada iteración devuelve una clave "c"(name, surname,...)
