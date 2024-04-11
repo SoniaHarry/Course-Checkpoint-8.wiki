@@ -229,3 +229,46 @@ REFERENCIAS:
 
 [https://www.w3schools.com/js/js_loop_while.asp](https://www.w3schools.com/js/js_loop_while.asp)
 
+
+## ¿Cuales son las diferencias entres const, let y var?
+
+Las variables pueden declararse en Javascript de 3 maneras, usando:
+
+* **Var:**
+
+La palabra clave var sólo debe usarse en código escrito para navegadores más antiguos.
+Se definen valores que se pueden modificar.
+
+```
+var x = 5;
+var y = 6;
+var z = x + y; // z almacena el valor 11
+```
+
+* **Let:**
+
+Se definen valores que se pueden modificar.
+
+```
+const price1 = 5;
+const price2 = 6;
+let total = price1 + price2; // total almacena el valor 11
+```
+
+* **Const:**
+
+Estos son valores constantes y no se pueden cambiar.
+
+```
+const x = 5;
+const y = 6;
+const z = x + y; // z almacena el valor 11
+```
+
+Como norma general:
+
+* Se considera una buena práctica de programación declarar siempre las variables antes de su uso.
+* Utilice siempre const si el valor no debe cambiarse.
+* Utilice siempre const si no se debe cambiar el tipo (matrices y objetos).
+* Solo usa let si no puedes usar const.
+* Utilice var únicamente si DEBE admitir navegadores antiguos.
