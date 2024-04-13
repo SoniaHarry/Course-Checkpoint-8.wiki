@@ -8,11 +8,11 @@ JavaScript soporta varios tipos de bucles, a continuación se muestra cada tipo:
 
 <ins>_Sintaxis:_</ins>
 
-`
+```
 for (expresion1; expresion2; expresion3) {
   // bloque de código a ejecutar
 }
-`
+```
 
 $\color{blue}expresion1$ -> Se ejecuta (una vez) antes de la ejecución del bloque de código.
 
@@ -71,11 +71,11 @@ for (let i = 0; i < 5;) {
 
 <ins>_Sintaxis:_</ins>
 
-`
+```
 for (key in object) {
   // bloque de código a ejecutar
 }
-`
+```
 
 <ins>_Ejemplo:_<ins>
 
@@ -130,11 +130,11 @@ Recorre los valores de un objeto iterable. Le permite recorrer estructuras de da
 
 <ins>_Sintaxis:_</ins>
 
-`
+```
 for (variable of iterable) {
   // bloque de código a ejecutar
 }
-`
+```
 
 $\color{blue}variable$  -> Para cada iteración, el valor de la siguiente propiedad se asigna a la variable. La variable se puede declarar con const, let o var.
 
@@ -168,11 +168,11 @@ El bucle while recorre un bloque de código siempre que una condición especific
 
 <ins>_Sintaxis:_</ins>
 
-`
+```
 while (condition) {
   // bloque de código a ejecutar
 }
-`
+```
 
 <ins>_Ejemplo:_<ins>
 
@@ -194,12 +194,12 @@ Este bucle es una variante del bucle while. Este bucle ejecutará el bloque de c
 
 <ins>_Sintaxis:_</ins>
 
-`
+```
 do {
   // bloque de código a ejecutar
 }
 while (condition);
-`
+```
 
 <ins>_Ejemplo:_</ins>
 
@@ -449,7 +449,7 @@ saludar = {
 <ins>_Hoisting de const_<ins>
 Al igual que let, const las declaraciones const se elevan a la parte superior, pero no se inicializan.
 
-Como norma general:
+### Como norma general:
 
 * Se considera una buena práctica de programación declarar siempre las variables antes de su uso.
 * Utilice siempre const si el valor no debe cambiarse.
@@ -476,9 +476,9 @@ Las funciones de flecha nos permiten escribir una sintaxis de función más cort
 
 <ins>_Sintaxis_<ins>
 
-`
+```
 let namefunc = (arg1, arg2, ..., argN) => expression;
-`
+```
 
 <ins>_Ejemplo con parámetros:_<ins>
 
@@ -490,15 +490,15 @@ let myFunction = (a, b) => {
 
 > **_NOTA:_** Si la función tiene solo una declaración y la declaración devuelve un valor, se puede eliminar los corchetes y la palabra clave return quedando así:
 
-`
+```
 let myFunction = (a, b) => a * b;
-`
+```
 
 Para ejecutar la anterior función:
 
-`
+```
 myFunction (2,3);
-`
+```
 
 <ins>_Ejemplo sin parámetros:_<ins>
 
@@ -510,15 +510,15 @@ hello = () => {
 
 > **_NOTA:_** Si la función tiene solo una declaración y la declaración devuelve un valor, se puede eliminar los corchetes y la palabra clave return quedando asi:
 
-`
+```
 hello = () => "Hello World!";
-`
+```
 
 Para ejecutar la anterior función:
 
-`
+```
 hello();
-`
+```
 
 Si quisiéramos escribir la función tradicional serían estas en ambos casos:
 
@@ -531,6 +531,7 @@ hello = function(){
   return "Hello World!";	
 }
 ```
+La forma de llamar a las funciones tradicionales es la misma que cuando llamamos a funciones flecha.
 
 La utilización de las funciones flecha es limitada y no se puede utilizar en todas las situaciones.
 
@@ -543,14 +544,24 @@ La utilización de las funciones flecha es limitada y no se puede utilizar en to
 * No se puede utilizar yield dentro de su cuerpo.
 
 ### Resumen
-* Las funciones de flecha son útiles para acciones simples, especialmente las de una sola línea. Vienen en dos variantes:
+* Las funciones de flecha son útiles para acciones simples, especialmente las de una sola línea. 
 
-Sin llaves: `(...args) => expression` – el lado derecho es una expresión: la función la evalúa y devuelve el resultado. Pueden omitirse los paréntesis si solo hay un argumento, por ejemplo `n => n*2´.
+* LAs funciones de flecha vienen en dos variantes:
 
-Con llaves: `(...args) => { body }` – las llaves nos permiten escribir varias declaraciones dentro de la función, pero necesitamos un return explícito para devolver algo.
+Sin llaves: 
+
+`(...args) => expression` –> el lado derecho es una expresión; la función la evalúa y devuelve el resultado. Pueden omitirse los paréntesis si solo hay un argumento, por ejemplo:
+
+`n => n*2´.
+
+Con llaves: `(...args) => { body }` –> las llaves nos permiten escribir varias declaraciones dentro de la función, pero necesitamos un return explícito para devolver algo.
 
 REFERENCIAS:
 
 [https://www.w3schools.com/js/js_arrow_function.asp](https://www.w3schools.com/js/js_arrow_function.asp)
 
 [https://developer.mozilla.org/es/docs/Web/JavaScript/Reference/Functions/Arrow_functions](https://developer.mozilla.org/es/docs/Web/JavaScript/Reference/Functions/Arrow_functions)
+
+
+## ¿Qué es una deconstrucción de variables?
+
