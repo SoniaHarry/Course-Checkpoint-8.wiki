@@ -1,3 +1,5 @@
+![](https://github.com/SoniaHarry/Course-Checkpoint-8/blob/e6fd46803b202eb6076723cbe0e11b3a393efd0f/img/desestructuracionjs.png)
+
 # ¿Qué es una deconstrucción de variables?
 
 Desconstrucción ó desestructuración ambas palabras significan lo mismo. Es la utilización de una expresión de JavaScript que permite desempacar valores de **arrays** o propiedades de **objetos** en distintas variables.
