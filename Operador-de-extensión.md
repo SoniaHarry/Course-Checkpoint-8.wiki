@@ -88,3 +88,14 @@ En este código, originalArray es una array con dos elementos. Utilizando el ope
 Cuando obtengas la salida de copiedArray, la salida mostrará que se ha añadido 99 al array del primer elemento, pero hay un problema con la copia superficial que hace el operador de extensión. El cambio en copiedArray afecta a originalArray.
 
 Esto se debe a que el operador de extensión no crea copias completamente nuevas de los elementos o propiedades, sino que comparte referencias a los elementos o propiedades originales. Esto puede tener implicaciones de rendimiento cuando se trabaja con arrays u objetos grandes.
+
+
+***
+
+REFERENCIAS:
+
+[https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/Spread_syntax](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/Spread_syntax)
+
+[https://dev.to/alextomas80/el-operador-spread-en-javascript-12hc](https://dev.to/alextomas80/el-operador-spread-en-javascript-12hc)
+
+[https://www.w3schools.com/react/react_es6_spread.asp](https://www.w3schools.com/react/react_es6_spread.asp)
