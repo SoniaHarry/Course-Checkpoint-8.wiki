@@ -92,7 +92,7 @@ Esto se debe a que el operador de extensión no crea copias completamente nuevas
 
 ***
 
-REFERENCIAS:
+:books:REFERENCIAS:
 
 [https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/Spread_syntax](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/Spread_syntax)
 
