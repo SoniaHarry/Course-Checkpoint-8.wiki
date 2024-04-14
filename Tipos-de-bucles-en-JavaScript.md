@@ -46,12 +46,11 @@ The number is 4
 $\color{blue}expresion1$ -> let i = 0
 Se usa para inicializar la variable inicial
 
-> **_NOTA:_** Se pueden inicializar en la expresion1 varios valores siempre separados por una coma. 
+> **_NOTA:_** Deberíamos saber que se pueden inicializar en la expresion1 varios valores siempre separados por una coma. 
 
 <ins>_Ejemplo:_</ins>
 
 ```
-let text=""; //Se inicializa la variable
 const cars = ["BMW", "Volvo", "Saab", "Ford"]; //Se inicializa el array
 for (let i = 0, len = cars.length, text = ""; i < len; i++) {
   text += cars[i] + "\n";
@@ -59,7 +58,8 @@ for (let i = 0, len = cars.length, text = ""; i < len; i++) {
 }
 ```
 
-El ejemplo anterior; cars.length devuelve la longitud del array (4) y en cada vuelta del bucle la variable text devolverá unos resultados:
+El ejemplo anterior en la $\color{blue}expresion1$ ->  *let i = 0, len = cars.length, text = "";* se inicializan las variables i, len y text.
+cars.length devuelve la longitud del array (4) y en cada vuelta del bucle la variable text devolverá unos resultados:
 
 Primera vuelta -> i=0 -> 
 "BMW"
@@ -80,22 +80,42 @@ Volvo
 Saab
 Ford
 "
+> **_IMPORTANTE:_** En el ejemplo anterior si llamamos a console.log(text); fuera del bucle nos devolverá el siguiente $\color{red}error$.
 
-> **_NOTA:_** La expresion1 es opcional, habrá que inicializar la variable inicial antes del bucle.
+```
+Uncaught ReferenceError: text is not defined 
+ at https://cdpn.io/cpe/boomboom/pen.js?key=pen.js-7b90d2fe-2bea-6863-488d-52f25630de0c:9
+```
+
+> **_NOTA:_** También deberíamos saber que la expresion1 es opcional, por lo que si no se define expresion1 habrá que inicializar la variable inicial antes del bucle.
 
 <ins>_Ejemplo:_</ins>
 
 ```
+let text="";
 let i = 0
 for (; i < 5; i++) {
-  text += "The number is " + i + "<br>";
+  text += "The number is " + i + "\n";
 }
+console.log(text);
+/* Devuelve
+"The number is 0
+The number is 1
+The number is 2
+The number is 3
+The number is 4
+"
+*/
 ```
+
+
 
 $\color{blue}expresion2$-> i < 5
 Se usa para evaluar la condición de la variable inicial. Si la expresion2 es verdadera el ciclo comenzará de nuevo, si la expresion2 devuelve falso el ciclo finalizará.
 
 > **_NOTA:_** La expresion2 es opcional. Pero es IMPORTANTE que dentro del bucle exista la instrucción *break* que provoca una interrupción del bucle, ya que sino el bucle nunca terminaría provocando que el navegador se bloquee.
+
+
 
 $\color{blue}expresion3$ -> i++
 Se usa para incrementar el valor de la variable inicial, aunque puede hacer cualquier cosa; incrementar, decrementar, ...
@@ -105,11 +125,23 @@ Se usa para incrementar el valor de la variable inicial, aunque puede hacer cual
 <ins>_Ejemplo:_</ins>
 
 ``` 
+let text="";
 for (let i = 0; i < 5;) {
-  text += "The number is " + i + "<br>";
+  text += "The number is " + i + "\n";
   i++
 }
+console.log(text);
+/* Devuelve
+"The number is 0
+The number is 1
+The number is 2
+The number is 3
+The number is 4
+"
+*/
 ```
+
+***
 
 * ## **FOR IN**
 
@@ -128,8 +160,12 @@ const client = {name:"John", surname:"Doe", age:25};
 
 let text = "";
 for (let c in client) {
-  text += person[c];
+  text += client[c];
 }
+console.log(text);
+/* Devuelve
+"JohnDoe25"
+*/
 ```
 
 <ins>_Analicemos este caso:_</ins>
@@ -139,7 +175,9 @@ Cada iteración devuelve una clave $\color{blue}c$ (name, surname,...)
 La clave se utiliza para acceder al valor, es decir, $\color{blue}client[c]$
 (client['name'], ...)
 
-Además utilizando *for in* se pueden recorrer las propiedades de una matriz.
+
+
+> **_NOTA:_** Además utilizando *for in* se pueden recorrer las propiedades de una matriz.
 
 <ins>_Ejemplo:_</ins>
 
@@ -150,9 +188,12 @@ let text = "";
 for (let x in numbers) {
   text += numbers[x];
 }
+/* Devuelve
+"45491625"
+*/
 ```
 
-> **_NOTA:_** No use este *for in* en una matriz si el orden del índice es importante. Es mejor utilizar un bucle *for of* ó *Array.forEach()* cuando el orden es importante.
+> **_IMPORTANTE:_** No use este *for in* en una matriz si el orden del índice es importante. Es mejor utilizar un bucle *for of* ó *Array.forEach()* cuando el orden es importante.
 
 Array.forEach()
 El método forEach() llama a una función (una función de devolución de llamada) una vez para cada elemento de la matriz. 
@@ -168,7 +209,13 @@ numbers.forEach(myFunction);
 function myFunction(value, index, array) {
   text += value;
 }
+console.log(text);
+/*
+"45491625"
+*/
 ```
+
+***
 
 * ## **FOR OF**
 
@@ -195,18 +242,30 @@ let text = "";
 for (let x of cars) {
   text += x;
 }
+console.log(text);
+/* Devuelve
+"BMWVolvoMini"
+*/
 ```
+
+
 
 <ins>_Ejemplo string:_<ins>
 
 ```
-let language = "JavaScript";
-
+let language = "JS";
 let text = "";
 for (let x of language) {
-text += x;
+  text += x;
+  console.log(x + "\n");
 }
+/* Devuelve
+"J"
+"S"
+*/
 ```
+
+***
 
 * ## **WHILE**
 
@@ -223,16 +282,32 @@ while (condition) {
 <ins>_Ejemplo:_<ins>
 
 ```
+let text="";
+let i=3;
 while (i < 10) {
-  text += "The number is " + i;
+  text += "The number is " + i + "\n";
   i++;
 }
+console.log(text);
+/* Devuelve
+"The number is 3
+The number is 4
+The number is 5
+The number is 6
+The number is 7
+The number is 8
+The number is 9
+"
+*/
 ```
 
 $\color{blue}condition$ -> i < 10 . 
 El código del bucle se ejecutará una y otra vez, siempre que la variable (i) sea menor que 10.
 
 > **_NOTA:_** Recuerde incrementar el valor de la variable usada en la condición ( i++; ) porque sino el bucle nunca terminará y estaríamos delante de un bucle infinito.
+
+
+***
 
 * ## **DO WHILE**
 
@@ -252,14 +327,19 @@ while (condition);
 El siguiente ejemplo utiliza un bucle do while. El bucle siempre se ejecutará al menos una vez, incluso si la condición es falsa, porque el bloque de código se ejecuta antes de que se pruebe la condición.
 
 ```
+let text="";
+let i=3;
 do {
   text += "The number is " + i;
   i++;
 }
 while (i < 10);
+/* Devuelve
+"The number is 3 The number is 4 The number is 5 The number is 6 The number is 7 The number is 8 The number is 9 "
+*/
 ```
 
-> **_NOTA:_** Recuerde incrementar el valor de la variable usada en la condición ( i++; ) porque sino el bucle nunca terminará y estaríamos delante de un bucle infinito.
+> **_IMPORTANTE:_** Recuerde incrementar el valor de la variable usada en la condición ( i++; ) porque sino el bucle nunca terminará y estaríamos delante de un bucle infinito.
 
 :books:REFERENCIAS:
 
