@@ -69,9 +69,9 @@ console.log(second); // Devuelve: 2
 console.log(rest); // Devuelve: [3, 4, 5]
 ```
 
-> **_NOTA:_** OJO!! Copias superficiales. A continuación explicamos el problema de las copias superficiales.
-
 <ins>_Ejemplo copias superficiales_<ins>
+
+> **_NOTA:_** OJO!! Copias superficiales. A continuación explicamos el problema de las copias superficiales.
 
 ```
 const originalArray = [[1, 2, 3, 4], 12];
