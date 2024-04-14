@@ -8,7 +8,7 @@ En esta guía se explicarán conceptos de JavaScript desarrollados en el curso. 
 
 * :blue_book:[¿Qué tipo de bucles hay en JS?](https://github.com/SoniaHarry/Course-Checkpoint-8/wiki/Tipos-de-bucles-en-JavaScript)
 
-* :blue_book:¿Cuáles son las diferencias entre const, let y var?
+* :blue_book:[¿Cuáles son las diferencias entre const, let y var?](https://github.com/SoniaHarry/Course-Checkpoint-8/wiki/Diferencias-entres-const,-let-y-var)
 
 * :blue_book:¿Qué es una función de flecha?
 
