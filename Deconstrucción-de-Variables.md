@@ -458,7 +458,10 @@ console.log(foo); // "Sonia"
 console.log(bar); // "España"
 ```
 
-REFERENCIAS:
+
+***
+
+:books:REFERENCIAS:
 
 [https://www.freecodecamp.org/espanol/news/desestructuracion-de-arreglos-y-objetos-en-javascript/#:~:text=Es%20una%20expresi%C3%B3n%20de%20JavaScript,objectos%20y%20asignarlos%20a%20variables.](https://www.freecodecamp.org/espanol/news/desestructuracion-de-arreglos-y-objetos-en-javascript/#:~:text=Es%20una%20expresi%C3%B3n%20de%20JavaScript,objectos%20y%20asignarlos%20a%20variables.)
 
