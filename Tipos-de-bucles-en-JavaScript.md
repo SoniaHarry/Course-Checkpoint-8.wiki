@@ -141,6 +141,7 @@ The number is 4
 */
 ```
 
+
 ***
 
 * ## **FOR IN**
@@ -215,6 +216,7 @@ console.log(text);
 */
 ```
 
+
 ***
 
 * ## **FOR OF**
@@ -265,6 +267,7 @@ for (let x of language) {
 */
 ```
 
+
 ***
 
 * ## **WHILE**
@@ -300,6 +303,8 @@ The number is 9
 "
 */
 ```
+
+<ins>_Analicemos este caso:_<ins>
 
 $\color{blue}condition$ -> i < 10 . 
 El código del bucle se ejecutará una y otra vez, siempre que la variable (i) sea menor que 10.
@@ -340,6 +345,9 @@ while (i < 10);
 ```
 
 > **_IMPORTANTE:_** Recuerde incrementar el valor de la variable usada en la condición ( i++; ) porque sino el bucle nunca terminará y estaríamos delante de un bucle infinito.
+
+
+***
 
 :books:REFERENCIAS:
 
