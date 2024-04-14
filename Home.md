@@ -16,7 +16,7 @@ En esta guía se explicarán conceptos de JavaScript desarrollados en el curso. 
 
 * :blue_book:[¿Qué hace el operador de extensión en JS?](https://github.com/SoniaHarry/Course-Checkpoint-8/wiki/Operador-de-extensi%C3%B3n)
 
-* :blue_book:¿Qué es la programación orientada a objetos?
+* :blue_book:[¿Qué es la programación orientada a objetos?](https://github.com/SoniaHarry/Course-Checkpoint-8/wiki/Programaci%C3%B3n-Orientada-a-Objetos)
 
 * :blue_book:[¿Qué es una promesa en JS?](https://github.com/SoniaHarry/Course-Checkpoint-8/wiki/Promesas-JS)
 
