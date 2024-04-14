@@ -1,8 +1,12 @@
+<p align="center">
+  <img src="https://github.com/SoniaHarry/Course-Checkpoint-8/blob/50046def84c7bc4f142210019a62a0093607dff6/img/variables.png">
+</p>
+
 # ¿Cuales son las diferencias entres const, let y var?
 
 Las variables pueden declararse en Javascript de 3 maneras, usando:
 
-* ### **VAR**
+* ## **VAR**
 
 Estas variables se pueden modificar.
 La palabra clave **var** sólo debe usarse en código escrito para navegadores más antiguos.
@@ -17,7 +21,7 @@ var z = x + y; // z almacena el valor 11
 
 <ins>_Ámbito:_<ins>
 
-El ámbito, significa esencialmente dónde están disponibles estas variables para su uso. Las declaraciones **var** tienen un ámbito global o un ámbito de función/local.
+El ámbito, significa dónde están disponibles estas variables para su uso. Las declaraciones **var** tienen un ámbito global o un ámbito de función/local.
 
 El **ámbito es global** cuando una variable var se declara fuera de una función. Esto significa que cualquier variable que se declare con var fuera de una función está disponible para su uso en toda la pantalla.
 
@@ -34,7 +38,14 @@ function greeting() {
 
 <ins>_Analizamos el ejemplo_<ins>
 
-La variable **saludar** tiene un **ámbito global** porque existe fuera de la función mientras que la variable **hola** tiene un **ámbito local**. Así que no podemos acceder a la variable hola fuera de la función. Si intentáramos acceder a la variable **hola** desde fuera nos mostraría el siguiente error:
+La variable **saludar** tiene un **ámbito global** porque existe fuera de la función mientras que la variable **hola** tiene un **ámbito local**. Así que no podemos acceder a la variable hola fuera de la función. Si intentáramos acceder a la variable **hola** desde fuera nos mostraría el siguiente $\color{red}error$:
+
+```
+Uncaught ReferenceError: hola is not defined 
+ at https://cdpn.io/cpe/boomboom/pen.js?key=pen.js-bae5c6e6-d7d8-540d-5175-f81cee09692c:6
+```
+
+Este es el ejemplo que muestra el error:
 
 ```
 var saludar = "Hi, hola";
@@ -45,6 +56,8 @@ function greeting() {
 console.log(hola); // error: hola is not defined
 ```
 
+
+
 > **_NOTA:_** Las variables con **var** se pueden volver a declarar y modificar.
 
 Vemos aquí dos posibles tipos de declaración y modificación:
@@ -52,11 +65,13 @@ Vemos aquí dos posibles tipos de declaración y modificación:
 ```
 var saludar = "Hi, hola";
 var saludar = "dice Hola";
+console.log(saludar); // Devuelve "dice Hola" 
 ```
 
 ```
 var saludar = "Hi, hola";
 saludar = "dice Hola";
+console.log(saludar); // Devuelve "dice Hola" 
 ```
 
 <ins>_Hoisting de var_<ins>
@@ -76,7 +91,7 @@ console.log(saludar); // saludar is undefined
 saludar = "dice hola"
 ```
 
-Entonces las variables con **var** se elevan a la parte superior de su ámbito y se inicializan con un valor de **undefined**.
+Por lo tanto las variables con **var** se elevan a la parte superior de su ámbito y se inicializan con un valor de **undefined**.
 
 <ins>_Problema con var_<ins>
 
@@ -99,7 +114,10 @@ Si el $\color{blue}contador >3$ devuelve true, $\color{blue}saludar$ se redefine
 
 Si has utilizado $\color{blue}saludar$ en otras partes de tu código, puede que te sorprenda la salida que puedes obtener. Esto probablemente causará muchos errores en tu código. Por eso son necesarios **let** y **const**.
 
-* ### **LET**
+
+***
+
+* ## **LET**
 
 Se definen valores que se pueden modificar.
 
@@ -123,17 +141,25 @@ Así que una variable declarada en un bloque con **let** solo está disponible p
 <ins>_Ejemplo:_<ins>
 
 ```
-var contador = 5;
+let contador = 5;
 if (contador > 3) {
-  var saludar = "dice Hola"; 
+  let saludar = "dice Hola"; 
   console.log(saludar) // "dice Hola"
 }
 console.log(saludar) // "saludar is not defined"
 ```
 
-> **_NOTA:_** let puede modificarse pero no volver a declararse.
+Vemos como en este último ejemplo al intentar llamar a saludar fuera del bloque nos muestra el siguiente $\color{red}error$:
 
-Al igual que var,  una variable declarada con let puede ser actualizada dentro de su ámbito. A diferencia de var, una variable let no puede ser re-declarada dentro de su ámbito. Así que mientras esto funciona:
+```
+Uncaught ReferenceError: saludar is not defined 
+ at https://cdpn.io/cpe/boomboom/pen.js?key=pen.js-064ef325-5abd-d4d7-4c34-efa834c98250:6
+```
+
+
+> **_NOTA:_** Además **let** puede modificarse pero no volver a declararse.
+
+Al igual que **var**,  una variable declarada con **let** puede ser actualizada dentro de su ámbito. A diferencia de **var**, una variable **let** no puede ser re-declarada dentro de su ámbito. Así que mientras esto funciona:
 
 <ins>_Ejemplo:_<ins>
 
@@ -153,7 +179,7 @@ let saludar = "dice Hola"; // error: Identifier 'saludar' has already been decla
 
 > **_NOTA:_** Una misma variable se puede definir en diferentes ámbitos. Por este motivo **let** sea una mejor opción que **var**. Cuando se utiliza **let**, no hay que preocuparse de sí se ha utilizado para una variable antes, puesto que una variable solo existe dentro de su ámbito.
 
-Además, como una variable no puede ser declarada más de una vez dentro de un ámbito, entonces el problema discutido anteriormente que ocurre con var no sucede.
+Además, como una variable no puede ser declarada más de una vez dentro de un ámbito, entonces el problema discutido anteriormente que ocurre con **var** no sucede.
 
 <ins>_Ejemplo:_<ins>
 
@@ -167,9 +193,12 @@ console.log(saludar); // "Hi Hola"
 ```
 
 <ins>_Hoisting de let_<ins>
-Al igual que  var, las declaraciones let se elevan a la parte superior. A diferencia de var que se inicializa como undefined, la palabra clave let no se inicializa. Sí que si intentas usar una variable let antes de declararla, obtendrás un Reference Error.
+Al igual que  **var**, las declaraciones **let** se elevan a la parte superior. A diferencia de **var** que se inicializa como undefined, la palabra clave **let** no se inicializa. Así que si intentas usar una variable **let** antes de declararla, obtendrás un Reference Error.
 
-* ### **CONST**
+
+***
+
+* ## **CONST**
 
 Estas variables mantienen valores constantes y al igual que las **let** no se pueden volver a declarar.
 
@@ -186,9 +215,9 @@ const z = x + y; // z almacena el valor 11
 Las variables **const** tienen un ámbito de bloque.
 Un bloque es un trozo de código delimitado por {}. Todo lo que está dentro de llaves es un bloque.
 
-Solamente se puede acceder a las declaraciones const dentro del bloque en el que fueron declaradas.
+Solamente se puede acceder a las declaraciones **const** dentro del bloque en el que fueron declaradas.
 
-> **_NOTA:_** Una variable declarada con **const** dentro del mismo ámbito no se puede actualizar ni volver a declarar. Este comportamiento es algo diferente cuando se trata de **objetos** declarados con **const**. Mientras que un **objeto** **const** no se puede actualizar, las propiedades de este **objeto** sí se pueden actualizar. 
+> **_IMPORTANTE:_** Una variable declarada con **const** dentro del mismo ámbito no se puede actualizar ni volver a declarar. Este comportamiento es algo diferente cuando se trata de **objetos** declarados con **const**. Mientras que un **objeto** **const** no se puede actualizar, las propiedades de este **objeto** sí se pueden actualizar. 
 
 <ins>_Ejemplo:_<ins>
 
@@ -217,7 +246,10 @@ saludar = {
 <ins>_Hoisting de const_<ins>
 Al igual que let, const las declaraciones const se elevan a la parte superior, pero no se inicializan.
 
-### Como norma general:
+
+***
+
+## Como norma general:
 
 * Se considera una buena práctica de programación declarar siempre las variables antes de su uso.
 * Utilice siempre const si el valor no debe cambiarse.
@@ -225,14 +257,19 @@ Al igual que let, const las declaraciones const se elevan a la parte superior, p
 * Solo usa let si no puedes usar const.
 * Utilice var únicamente si DEBE admitir navegadores antiguos.
 
-### Diferencias
+
+
+## Diferencias
 
 * Las declaraciones **var** tienen un ámbito global o un ámbito local, mientras que **let** y **const** tienen un ámbito de bloque.
 * Las variables **var** pueden ser modificadas y re-declaradas dentro de su ámbito, mientras que las variables **let** pueden ser modificadas, pero no re-declaradas; y las variables **const** no pueden ser modificadas ni re-declaradas.
 * Todas ellas se elevan a la parte superior de su ámbito. Pero mientras que las variables **var** se inicializan con **undefined**, **let** y **const** no se inicializan.
 * Mientras que **var** y **let** pueden ser declaradas sin ser inicializadas, **const** debe ser inicializada durante la declaración.
 
-REFERENCIAS:
+
+***
+
+:books:REFERENCIAS:
 
 [https://cybmeta.com/var-let-y-const-en-javascript](https://cybmeta.com/var-let-y-const-en-javascript)
 
