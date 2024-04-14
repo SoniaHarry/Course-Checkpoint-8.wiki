@@ -1,4 +1,4 @@
-## ¿Cuales son las diferencias entres const, let y var?
+# ¿Cuales son las diferencias entres const, let y var?
 
 Las variables pueden declararse en Javascript de 3 maneras, usando:
 
