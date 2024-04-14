@@ -20,7 +20,7 @@ En esta guía se explicarán conceptos de JavaScript desarrollados en el curso. 
 
 * :blue_book:¿Qué es una promesa en JS?
 
-* :blue_book:¿Qué hacen async y await por nosotros?
+* :blue_book:[¿Qué hacen async y await por nosotros?](https://github.com/SoniaHarry/Course-Checkpoint-8/wiki/Async-y-Await)
 
 Espero que os sirva para aclarar conceptos, tengo que comentar que cada materia a desarrollar tiene al final unas referencias a webs donde ver más ejemplos y situaciones.
 
