@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://github.com/SoniaHarry/Course-Checkpoint-8/blob/b2b2b0bbbca537d0152da019aa92dab991c46dda/img/bucles.png">
+  <img src="https://github.com/SoniaHarry/Course-Checkpoint-8/blob/a482ea3f7b08a8581b59b3fdff39afcf5daceb7c/img/promesas.jpeg">
 </p>
 
 # ¿Qué es una promesa JS?
