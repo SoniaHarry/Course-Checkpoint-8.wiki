@@ -19,7 +19,7 @@ var y = 6;
 var z = x + y; // z almacena el valor 11
 ```
 
-<ins>_Ámbito:_<ins>
+### Ámbito
 
 El ámbito, significa dónde están disponibles estas variables para su uso. Las declaraciones **var** tienen un ámbito global o un ámbito de función/local.
 
@@ -74,7 +74,7 @@ saludar = "dice Hola";
 console.log(saludar); // Devuelve "dice Hola" 
 ```
 
-<ins>_Hoisting de var_<ins>
+### Hoisting de var
 
 Hoisting es un mecanismo de JavaScript en el que las variables y declaraciones de funciones se mueven a la parte superior de su ámbito antes de la ejecución del código. Esto significa que si hacemos esto:
 
@@ -93,7 +93,7 @@ saludar = "dice hola"
 
 Por lo tanto las variables con **var** se elevan a la parte superior de su ámbito y se inicializan con un valor de **undefined**.
 
-<ins>_Problema con var_<ins>
+### Problema con var
 
 Existe un problema que viene con  **var**. 
 
@@ -131,7 +131,7 @@ const price2 = 6;
 let total = price1 + price2; // total almacena el valor 11
 ```
 
-<ins>_Ámbito:_<ins>
+### Ámbito:
 
 Las variables **let** tienen un ámbito de bloque.
 Un bloque es un trozo de código delimitado por {}. Todo lo que está dentro de llaves es un bloque.
@@ -192,7 +192,8 @@ if (true) {
 console.log(saludar); // "Hi Hola"
 ```
 
-<ins>_Hoisting de let_<ins>
+### Hoisting de let
+
 Al igual que  **var**, las declaraciones **let** se elevan a la parte superior. A diferencia de **var** que se inicializa como undefined, la palabra clave **let** no se inicializa. Así que si intentas usar una variable **let** antes de declararla, obtendrás un Reference Error.
 
 
@@ -210,7 +211,7 @@ const y = 6;
 const z = x + y; // z almacena el valor 11
 ```
 
-<ins>_Ámbito:_<ins>
+### Ámbito:
 
 Las variables **const** tienen un ámbito de bloque.
 Un bloque es un trozo de código delimitado por {}. Todo lo que está dentro de llaves es un bloque.
@@ -243,13 +244,14 @@ saludar = {
 } // error:  Assignment to constant variable.
 ```
 
-<ins>_Hoisting de const_<ins>
+### Hoisting de const
+
 Al igual que let, const las declaraciones const se elevan a la parte superior, pero no se inicializan.
 
 
 ***
 
-## Como norma general:
+## Como norma general
 
 * Se considera una buena práctica de programación declarar siempre las variables antes de su uso.
 * Utilice siempre const si el valor no debe cambiarse.
