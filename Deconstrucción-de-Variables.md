@@ -1,8 +1,6 @@
 <p align="center">
   <img src="https://github.com/SoniaHarry/Course-Checkpoint-8/blob/e6fd46803b202eb6076723cbe0e11b3a393efd0f/img/desestructuracionjs.png">
 </p>
-<h1 align="center"><b>Deconstrucción de Variables</b><br></h1>
-<br>
 
 # ¿Qué es una deconstrucción de variables?
 
