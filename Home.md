@@ -6,7 +6,7 @@
 
 En esta guía se explicarán conceptos de JavaScript desarrollados en el curso. A continuación se muestra un resumen de las materias a desarrollar.
 
-* :blue_book:¿Qué tipo de bucles hay en JS?
+* :blue_book:[¿Qué tipo de bucles hay en JS?](https://github.com/SoniaHarry/Course-Checkpoint-8/wiki/Tipos-de-bucles-en-JavaScript)
 
 * :blue_book:¿Cuáles son las diferencias entre const, let y var?
 
