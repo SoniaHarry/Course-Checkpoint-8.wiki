@@ -12,7 +12,7 @@ Comenzaremos con las operaciones de **desconstrucción de arrays**.
 
 En los siguientes ejemplos vamos a separar elementos de un array y sacarlo a variables individuales y lo vamos a realizar de la forma básica, aunque primero mostraremos un ejemplo de cómo hacer lo mismo sin utilizar la deconstrución y posterioremente el mismo ejemplo con deconstrucción.
 
-Ejemplo sin decontrucción:
+<ins>_Ejemplo sin decontrucción:_<ins>
 
 ```
 let sentence = ["Hola", "Yo" , "soy", "Sonia"];
@@ -25,7 +25,7 @@ console.log(who); // "Yo"
 
 Y así podemos ir sacando cada uno de los datos del array. Como vemos es un proceso repetitivo que podemos simplificar utilizando la deconstrucción.
 
-Ejemplo decontrucción de arrays:
+<ins>_Ejemplo con decontrucción de arrays:_<ins>
 
 ```
 let sentence = ["Hola", "Yo" , "soy", "Sonia"];;
@@ -54,11 +54,11 @@ console.log(greeting); // "Hola"
 console.log(who); // "Yo"
 ```
 
-NOTA: Las variables se establecen de izquierda a derecha. Así que la primera variable obtiene el primer elemento del arreglo, la segunda variable obtiene el segundo elemento, y así sucesivamente.
+> **_NOTA:_** Las variables se establecen de izquierda a derecha. Así que la primera variable obtiene el primer elemento del arreglo, la segunda variable obtiene el segundo elemento, y así sucesivamente.
 
 ### Omitir Elementos de un Array
 
-Ejemplo:
+<ins>_Ejemplo:_<ins>
 
 ```
 let [greeting,,, name] = ["Hola", "Yo" , "soy", "Sonia"];;
@@ -69,7 +69,7 @@ console.log(name); // "Sonia"
 
 En el ejemplo anterior se puede observar que en lugar de tener solo una coma, tenemos tres. El separador de coma se utiliza para omitir valores en un array. Por lo que, si se desea omitir un elemento en un array de sebera hacer uso de las comas.
 
-Ejemplo para saltar el primer y tercer elemento de la lista:
+<ins>Ejemplo para saltar el primer y tercer elemento de la lista:_<ins>
 
 ```
 let [,who,, name] = ["Hola", "Yo" , "soy", "Sonia"];;
@@ -82,7 +82,7 @@ console.log(name); // "Sonia"
 
 Para asignar parte de los datos de un array a variables y el resto de elementos a otra variable concreta, tenemos que utilizar los tres puntos (...):
 
-Ejemplo:
+<ins>_Ejemplo:_<ins>
 
 ```
 let [greeting, ...sentence] = ["Hola", "Yo" , "soy", "Sonia"];;
@@ -95,7 +95,7 @@ console.log(sentence); // ["Yo", "soy", "Sonia"]
 
 Asignar a las variables su valor mediante una deconstrucción separada de la declaración de la variable.
 
-Ejemplo: 
+<ins>_Ejemplo:_<ins>
 
 ```
 let num1, num2;
@@ -109,7 +109,7 @@ console.log(num2); // 2
 
 Los valores predeterminados se pueden asignar a las variables en caso de que el valor extraído del arreglo sea undefined.
 
-Ejemplo:
+<ins>_Ejemplo:_<ins>
 
 ```
 let num1, num2;
@@ -123,7 +123,7 @@ console.log(num2); // 8
 
 Los valores de dos variables se pueden intercambiar en una expresión de deconstrucción.
 
-Ejemplo:
+<ins>_Ejemplo:_<ins>
 
 ```
 let a = 1;
@@ -142,7 +142,7 @@ console.log(arr); // [1,3,2]
 
 También podemos extraer datos de un arreglo devuelto por una función. Digamos que tenemos una función que devuelve un arreglo como el del siguiente ejemplo:
 
-Ejmeplo:
+<ins>_Ejemplo:_<ins>
 
 ```
 function obtenerDatos() {
@@ -155,9 +155,9 @@ console.log(greeting); // "Hola"
 console.log(who); // "Yo"
 ```
 
-Y tambien se pueden ignorar los valores de retorno que no interesan.
+Y también se pueden ignorar los valores de retorno que no interesan.
 
-Ejemplo:
+<ins>_Ejemplo:_<ins>
 
 ```
 function obtenerDatos() {
@@ -172,7 +172,7 @@ console.log(name); // "Sonia"
 
 Incluso ignorar todos los valores devueltos.
 
-Ejemplo:
+<ins>_Ejemplo:_<ins>
 
 ```
 function obtenerDatos() {
@@ -186,7 +186,7 @@ let [,,,] = obtenerDatos();
 
 Cuando el método de expresión regular exec() encuentra una coincidencia, devuelve un arreglo que contiene primero toda la parte coincidente de la cadena y luego las partes de la cadena que coinciden con cada grupo entre paréntesis en la expresión regular. La deconstrucción te permite desempacar fácilmente las partes de este arreglo, ignorando la coincidencia completa si no es necesaria.
 
-Ejemplo:
+<ins>_Ejemplo:_<ins>
 
 ```
 function parseProtocol(url) {
@@ -210,7 +210,7 @@ console.log(parseProtocol('https://developer.mozilla.org/es/Web/JavaScript'));
 
 Empecemos por el caso más sencillo. Imaginemos que tenemos una estructura de datos que es un objeto. Utilizando la deconstrucción de objetos podemos separar en variables las propiedades que teníamos en el objeto.
 
-Ejemplo:
+<ins>_Ejemplo:_<ins>
 
 ```
 const user = {
@@ -227,7 +227,7 @@ console.log(role, age); // "admin" 49
 
 Comentar que estas dos ultimas líneas que muestran por consola esas variables, se pueden simplificar en una sola instrucción utilizando la deconstrucción.
 
-Ejemplo:
+<ins>_Ejemplo:_<ins>
 
 ```
 const user = {
@@ -252,7 +252,7 @@ console.log({ name, role, age });
 
 La sintaxis de resto, recordemos que es la utilización de los tres puntos **(...)** también se puede utilizar para recopilar claves de propiedad que aún no han sido asignadas durante la deconstrucción. Dichas claves y sus valores se copian en un nuevo objeto
 
-Ejemplo:
+<ins>_Ejemplo:_<ins>
 
 ```
 let user = {
@@ -275,7 +275,7 @@ En el ejemplo las propiedades restantes cuyas claves no formaban parte de los no
 
 Además se pueden renombrar las propiedades.
 
-Ejemplo:
+<ins>_Ejemplo:_<ins>
 
 ```
 const user = {
@@ -302,7 +302,7 @@ En este ejemplo se ha renombrado la propiedad **role** por **type**, por lo tant
 
 Y se puede pasar un valor por defecto como se suele hacer en los parámetros de una función.
 
-Ejemplo:
+<ins>_Ejemplo:_<ins>
 
 ```
 const user = {
@@ -329,7 +329,7 @@ En este apartado juntamos lo aprendido en los dos últimos apartados:
 * Deconstrucción de un objeto y asignación a una variable con un nombre diferente.
 * Asignación de un valor predeterminado en caso de que el valor desempacado sea **undefined**.
 
-Ejemplo:
+<ins>_Ejemplo:_<ins>
 
 ```
 const { a: aa = 10, b: bb = 5 } = { a: 3 };
@@ -356,7 +356,7 @@ console.log({ title, type });
 
 Desempacar campos de objetos pasados como parámetro de función.
 
-Ejemplo:
+<ins>_Ejemplo:_<ins>
 
 Esto desempaca el id, displayName y firstName del objeto user y los imprime.
 
@@ -384,7 +384,7 @@ console.log(whois(user)); // "sdelgado es Sonia"
 
 ### Establecer el Valor Predeterminado de un Parámetro de Función
 
-Ejemplo:
+<ins>_Ejemplo:_<ins>
 
 ```
 function drawChart({
@@ -410,7 +410,7 @@ drawChart({
 */
 ```
 
-Nota: En la declaración de la función para drawChart anterior, el lado izquierdo desestructurado se asigna a un objeto literal vacío en el lado derecho: 
+> **_NOTA:_** En la declaración de la función para drawChart anterior, el lado izquierdo desestructurado se asigna a un objeto literal vacío en el lado derecho: 
 `{size = 'big', coords = {x: 0, y: 0}, radius = 25} = {}. `
 Si se omite la asignación del lado derecho, la función buscará al menos un argumento para ser proporcionado cuando se invoca, mientras que en su forma actual, simplemente puedes llamar a drawChart() sin proporcionar ningún parámetro. 
 
@@ -418,7 +418,7 @@ Si se omite la asignación del lado derecho, la función buscará al menos un ar
 
 Las arreglos también se pueden usar con objetos en la deconstrucción de objetos.
 
-Ejemplo:
+<ins>_Ejemplo:_<ins>
 
 ```
 let user = {
@@ -437,7 +437,7 @@ console.log(bar); // ["Bego", "Lucia"]
 
 Los objetos también se pueden anidar al desestructurar.
 
-Ejemplo:
+<ins>_Ejemplo:_<ins>
 
 ```
 let user = {
