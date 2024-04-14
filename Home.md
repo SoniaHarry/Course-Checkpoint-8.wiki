@@ -10,7 +10,7 @@ En esta guía se explicarán conceptos de JavaScript desarrollados en el curso. 
 
 * :blue_book:[¿Cuáles son las diferencias entre const, let y var?](https://github.com/SoniaHarry/Course-Checkpoint-8/wiki/Diferencias-entres-const,-let-y-var)
 
-* :blue_book:¿Qué es una función de flecha?
+* :blue_book:[¿Qué es una función de flecha?](https://github.com/SoniaHarry/Course-Checkpoint-8/wiki/%C2%BFQu%C3%A9-es-una-funci%C3%B3n-de-flecha%3F)
 
 * :blue_book:¿Qué es la deconstrucción de variables?
 
