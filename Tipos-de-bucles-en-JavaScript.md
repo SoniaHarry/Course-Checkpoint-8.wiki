@@ -1,8 +1,12 @@
-## Qué tipo de bucles hay en JS?
+<p align="center">
+  <img src="https://github.com/SoniaHarry/Course-Checkpoint-8/blob/b2b2b0bbbca537d0152da019aa92dab991c46dda/img/bucles.png">
+</p>
+
+# ¿Qué tipo de bucles hay en JS?
 
 JavaScript soporta varios tipos de bucles, a continuación se muestra cada tipo:
 
-* ### **FOR**
+* ## **FOR**
 
 <ins>_Sintaxis:_</ins>
 
@@ -21,9 +25,20 @@ $\color{blue}expresion3$ -> Se ejecuta (cada vez) después de que se haya ejecut
 <ins>_Ejemplo:_</ins>
 
 ```
+let text=""; //Se inicializa la variable
 for (let i = 0; i < 5; i++) {
-  text += "The number is " + i + "<br>";
+  text += "The number is " + i + "\n";
 }
+console.log(text);
+
+/* Devuelve:
+"The number is 0
+The number is 1
+The number is 2
+The number is 3
+The number is 4
+"
+*/
 ```
 
 <ins>_Analicemos este caso:_</ins>
@@ -33,13 +48,42 @@ Se usa para inicializar la variable inicial
 
 > **_NOTA:_** Se pueden inicializar en la expresion1 varios valores siempre separados por una coma. 
 
+<ins>_Ejemplo:_</ins>
+
 ```
+let text=""; //Se inicializa la variable
+const cars = ["BMW", "Volvo", "Saab", "Ford"]; //Se inicializa el array
 for (let i = 0, len = cars.length, text = ""; i < len; i++) {
-  text += cars[i] + "<br>";
+  text += cars[i] + "\n";
+  console.log(text);
 }
 ```
 
+El ejemplo anterior; cars.length devuelve la longitud del array (4) y en cada vuelta del bucle la variable text devolverá unos resultados:
+
+Primera vuelta -> i=0 -> 
+"BMW"
+
+Segunda vuelta -> i=1 -> 
+"BMW
+Volvo
+"
+Tercera vuelta -> i=2 ->
+"BMW
+Volvo
+Saab
+"
+
+Cuarta vuelta -> i=3 ->
+"BMW
+Volvo
+Saab
+Ford
+"
+
 > **_NOTA:_** La expresion1 es opcional, habrá que inicializar la variable inicial antes del bucle.
+
+<ins>_Ejemplo:_</ins>
 
 ```
 let i = 0
@@ -58,6 +102,8 @@ Se usa para incrementar el valor de la variable inicial, aunque puede hacer cual
 
 > **_NOTA:_** La expresión3 es opcional. Pero habrá que incrementarla o realizar la operación que sea dentro del bucle. Ejemplo:
 
+<ins>_Ejemplo:_</ins>
+
 ``` 
 for (let i = 0; i < 5;) {
   text += "The number is " + i + "<br>";
@@ -65,7 +111,7 @@ for (let i = 0; i < 5;) {
 }
 ```
 
-* ### **FOR IN**
+* ## **FOR IN**
 
 <ins>_Sintaxis:_</ins>
 
@@ -94,7 +140,8 @@ La clave se utiliza para acceder al valor, es decir, $\color{blue}client[c]$
 (client['name'], ...)
 
 Además utilizando *for in* se pueden recorrer las propiedades de una matriz.
-Ejemplo:
+
+<ins>_Ejemplo:_</ins>
 
 ```
 const numbers = [45, 4, 9, 16, 25];
@@ -109,7 +156,8 @@ for (let x in numbers) {
 
 Array.forEach()
 El método forEach() llama a una función (una función de devolución de llamada) una vez para cada elemento de la matriz. 
-Ejemplo:
+
+<ins>_Ejemplo:_</ins>
 
 ```
 const numbers = [45, 4, 9, 16, 25];
@@ -122,7 +170,7 @@ function myFunction(value, index, array) {
 }
 ```
 
-* ### **FOR OF**
+* ## **FOR OF**
 
 Recorre los valores de un objeto iterable. Le permite recorrer estructuras de datos iterables como matrices, cadenas, listas ...
 
@@ -160,7 +208,7 @@ text += x;
 }
 ```
 
-* ### **WHILE**
+* ## **WHILE**
 
 El bucle while recorre un bloque de código siempre que una condición especificada sea verdadera.
 
@@ -186,7 +234,7 @@ El código del bucle se ejecutará una y otra vez, siempre que la variable (i) s
 
 > **_NOTA:_** Recuerde incrementar el valor de la variable usada en la condición ( i++; ) porque sino el bucle nunca terminará y estaríamos delante de un bucle infinito.
 
-* ### **DO WHILE**
+* ## **DO WHILE**
 
 Este bucle es una variante del bucle while. Este bucle ejecutará el bloque de código una vez, antes de verificar si la condición es verdadera, luego repetirá el bucle mientras la condición sea verdadera.
 
@@ -213,7 +261,7 @@ while (i < 10);
 
 > **_NOTA:_** Recuerde incrementar el valor de la variable usada en la condición ( i++; ) porque sino el bucle nunca terminará y estaríamos delante de un bucle infinito.
 
-REFERENCIAS:
+:books:REFERENCIAS:
 
 [https://developer.mozilla.org/es/docs/Web/JavaScript/Guide/Loops_and_iteration](https://developer.mozilla.org/es/docs/Web/JavaScript/Guide/Loops_and_iteration)
 
