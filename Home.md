@@ -14,7 +14,7 @@ En esta guía se explicarán conceptos de JavaScript desarrollados en el curso. 
 
 * :blue_book:[¿Qué es la deconstrucción de variables?](https://github.com/SoniaHarry/Course-Checkpoint-8/wiki/Deconstrucci%C3%B3n-de-Variables#combinando-arreglos-con-objetos)
 
-* :blue_book:¿Qué hace el operador de extensión en JS?
+* :blue_book:[¿Qué hace el operador de extensión en JS?](https://github.com/SoniaHarry/Course-Checkpoint-8/wiki/Operador-de-extensi%C3%B3n)
 
 * :blue_book:¿Qué es la programación orientada a objetos?
 
